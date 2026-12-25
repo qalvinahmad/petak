@@ -64,6 +64,8 @@ TypeScript · Vitest
 The source code is kept in a **private repository**. It is available on request for hiring and
 client reviews.
 
+<p align="center"><img src="assets/source/private-repo.png" width="760" alt="Private repository on GitHub" /><br><sub>The private repository on GitHub.</sub></p>
+
 ## Contact
 
 Alvin Ahmad · GitHub [@qalvinahmad](https://github.com/qalvinahmad)
