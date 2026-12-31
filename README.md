@@ -59,6 +59,11 @@ TypeScript · Vitest
 
 <sub>Screenshots use sample data. Map by OpenFreeMap and OpenMapTiles, data from OpenStreetMap contributors.</sub>
 
+## Documentation
+
+- [Documentation](docs/README.md): features, platforms and how to try it
+- [Changelog](CHANGELOG.md): what changed and when
+
 ## Source code
 
 The source code is kept in a **private repository**. It is available on request for hiring and
