@@ -73,3 +73,5 @@ Alvin Ahmad · GitHub [@qalvinahmad](https://github.com/qalvinahmad)
 ## License
 
 © 2026 Alvin Ahmad. All rights reserved. Shared for portfolio viewing only.
+
+[Watch the demo video](assets/demo.mp4)
